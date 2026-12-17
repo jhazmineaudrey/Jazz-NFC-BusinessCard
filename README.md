@@ -2,7 +2,6 @@
 A very, very barebones NFC card that I made during the Advent Hack Club event (Day 3, specifically!). The card includes a simple system for NFC, and some SVG designs and text. The card primarily serves as a simple personal card I can have (and a little advertisement for HC hehe). The card also includes a hole at the top left for possible lanyards or keychains. For a first-time PCB project I'd say I'm pretty happy with this :D
 
 ## **Bill of Materials (BOM):**
-
 <table>
     <tr>
         <th>Designator</th>
