@@ -7,6 +7,7 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
         <th>Designator</th>
         <th>Footprint</th>
         <th>Quantity</th>
+        <th>Price</th>
         <th>Value</th>
         <th>LCSC Part #</th>
     </tr>
@@ -14,6 +15,7 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
         <td>C1</td>
         <td>0603</td>
         <td>1</td>
+        <td>$0.01</td>
         <td>220n</td>
         <td></td>
     </tr>
@@ -21,6 +23,7 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
         <td>D1</td>
         <td>0805</td>
         <td>1</td>
+        <td>$0.01</td>
         <td>LED</td>
         <td></td>
     </tr>
@@ -28,6 +31,7 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
         <td>R1</td>
         <td>0603</td>
         <td>1</td>
+        <td>$0.01</td>
         <td>47</td>
         <td></td>
     </tr>
@@ -35,6 +39,7 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
         <td>U1</td>
         <td>NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm</td>
         <td>1</td>
+        <td>$0.31</td>
         <td>NT3H2111W0FHKH</td>
         <td>C710403</td>
     </tr>
