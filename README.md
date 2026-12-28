@@ -46,6 +46,6 @@ A very, very barebones NFC card that I made during the Advent Hack Club event (D
 </table>
 
 ## **Screenshots:**
-![PCB in Schematics](<Screenshot 2026-12-17 194624.png>)
+<img width="1237" height="875" alt="PCB in Editor" src="https://github.com/user-attachments/assets/cf87a026-640a-42eb-a77e-01cef84badac"/>
 ![PCB in Editor](<Screenshot 2026-12-17 194739.png>)
 ![PCB in 3D](image.png)
